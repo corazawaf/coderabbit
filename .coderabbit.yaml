@@ -543,7 +543,7 @@ reviews:
           considered.
 
       - name: "Test Layer Discipline & Duplication"
-        mes109fln.default-releaseode: warning
+        mode: warning
         instructions: |
           coraza's AGENTS.md Testing section is explicit that the test suite
           grew from 64 to 148 files while the engine "barely changed shape,"
